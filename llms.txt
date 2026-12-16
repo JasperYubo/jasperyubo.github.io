@@ -1,0 +1,8 @@
+# JasperYubo Open Network Index (Fanqiang Guide)
+
+> 开源翻墙与科学上网工具核验库、38 篇设备排障速查手册、远程只读知识 MCP 与 Linux VPS 自愈服务器助手。
+
+- [伴生站全量索引 (llms.txt)](https://jasperyubo.github.io/Fanqiang-Guide/llms.txt)：42 个独立速查页、314 条工具目录与 58 款梅林兼容表。
+- [主站全量 AI 索引 (fanqiang.guide/llms.txt)](https://fanqiang.guide/llms.txt)：主站 38 篇深度指南、97 条 FAQ 与远程 MCP `https://fanqiang.guide/mcp`。
+- [VPS 自建与服务器助手](https://fanqiang.guide/server/)：Debian 12 一键部署固定域名 TLS 与 PicoClaw AI 诊断助手。
+- [翻墙 VPS 推荐与搬瓦工 CN2 GIA 选机指南](https://fanqiang.guide/guides/vps-selection.html)：三网直连线路对比与防欺诈支付宝购买步骤。
